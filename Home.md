@@ -13,9 +13,9 @@ The component diagram shows how application layer interconnects with each other 
 [[/images/API-Explorer Componen.jpg|component diagram]]
 ### API Middleware class Diagram
 The class diagram describes how class arranges in its own package.
+[[/images/cl-tech.png|class diagram]]
 * HTTPClient class implements IClient interface and current implementation basically handles with Guzzle client but it support extend with other client implementation( eg : CURL) 
 * API Adapter package use Adapter design pattern and system support many third-party API adapters as long as Adapter implements IAdapter interface. Currently, System supports QuickBook API adaptor.
-[[/images/cl-tech.png|class diagram]]
 
 ## API Web application
 [[/images/api-explorere-web-app.jpg|web app]]
@@ -27,6 +27,8 @@ The class diagram describes how class arranges in its own package.
 
 ## How to scale the microservice 
 [[/images/API-Explorer-Scaling.jpg|scale diagram]]
+* API middleware develop as a microservice and it can be deployed as docker container
+* Based on number of requests for the application it's possible to spin up another container
 
 ## CI/CD Pipeline
 ### Build
