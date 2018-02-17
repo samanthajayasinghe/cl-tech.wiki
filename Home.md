@@ -14,7 +14,7 @@ The component diagram shows how application layer interconnects with each other 
 ### API Middleware class Diagram
 The class diagram describes how class arranges in its own package.
 * HTTPClient class implements IClient interface and current implementation basically handles with Guzzle client but it support extend with other client implementation( eg : CURL) 
-* Quick
+* API Adapter package use Adapter design pattern and system support many third-party API adapters as long as Adapter implements IAdapter interface. Currently, System supports QuickBook API adaptor.
 [[/images/cl-tech.png|class diagram]]
 
 ## How to scale the microservice 
