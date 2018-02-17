@@ -17,6 +17,8 @@ The class diagram describes how class arranges in its own package.
 * API Adapter package use Adapter design pattern and system support many third-party API adapters as long as Adapter implements IAdapter interface. Currently, System supports QuickBook API adaptor.
 [[/images/cl-tech.png|class diagram]]
 
+## API Web application
+[[/images/api-explorere-web-app.jpg|web app]]
 ## How to scale the microservice 
 [[/images/API-Explorer-Scaling.jpg|scale diagram]]
 
