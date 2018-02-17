@@ -9,3 +9,6 @@ API Explorer implements a Quick Book Adapter which supports to get following inf
 
 ## Project Component Architecture 
 [[/images/API-Explorer Componen.jpg|component diagram]]
+
+## How to scale the microservice 
+[[/images/API-Explorer-Scaling.jpg|scale diagram]]
