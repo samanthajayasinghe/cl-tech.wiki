@@ -7,7 +7,7 @@ API Explorer implements the Quick Book Adapter which supports to get the followi
 * Execute HTTP Request for any HTTP method( Get, Post, Put, Delete ) 
 * Get all endpoints 
 
-## [[#architecture|API Explorer Architecture]] 
+## API Explorer Architecture[[#architecture|cture]] 
 ### Component Diagram
 The component diagram shows how application layer interconnects with each other layers.
 [[/images/API-Explorer Componen.jpg|component diagram]]
