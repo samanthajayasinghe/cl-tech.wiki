@@ -1,4 +1,3 @@
-__TOC__
 # API Explorer
 API Explorer is a project that supports call the API via any interfaces. Currently, It supports to call it via the web interface and project architecture supports to call it via mobile or microdevice.
 
@@ -16,3 +15,12 @@ API Explorer implements a Quick Book Adapter which supports to get the following
 
 ## How to scale the microservice 
 [[/images/API-Explorer-Scaling.jpg|scale diagram]]
+
+## CI/CD Pipeline
+[![Travis Test](https://img.shields.io/travis/samanthajayasinghe/cl-tech/master.svg)](https://travis-ci.org/samanthajayasinghe/cl-tech)
+This project integrated with travis-ci.com and build the project for following PHP version 
+* PHP 5.6
+* PHP 7.0
+* PHP 7.1
+* PHP 7.2
+
