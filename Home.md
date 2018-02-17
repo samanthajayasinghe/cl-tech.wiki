@@ -7,8 +7,11 @@ API Explorer implements a Quick Book Adapter which supports to get following inf
 * Execute HTTP Request for any HTTP method( Get, Post, Put, Delete ) 
 * Get all endpoints 
 
-## Project Component Architecture 
+## API Explorer Architecture 
+### Component Diagram
 [[/images/API-Explorer Componen.jpg|component diagram]]
+### API Middleware class Diagram
+[[/images/cl-tech.png|class diagram]]
 
 ## How to scale the microservice 
 [[/images/API-Explorer-Scaling.jpg|scale diagram]]
