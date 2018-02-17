@@ -19,6 +19,12 @@ The class diagram describes how class arranges in its own package.
 
 ## API Web application
 [[/images/api-explorere-web-app.jpg|web app]]
+* API Web application implement as single page application ( SPA)
+* Connect button make a call to API middleware and derive access token
+* Access token and application metadata keeps in browser local storage
+* Endpoint request form load dynamically based on access point information
+* Response box load dynamically based on API middleware response information 
+
 ## How to scale the microservice 
 [[/images/API-Explorer-Scaling.jpg|scale diagram]]
 
