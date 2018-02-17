@@ -17,10 +17,9 @@ API Explorer implements a Quick Book Adapter which supports to get the following
 [[/images/API-Explorer-Scaling.jpg|scale diagram]]
 
 ## CI/CD Pipeline
-[![Travis Test](https://img.shields.io/travis/samanthajayasinghe/cl-tech/master.svg)](https://travis-ci.org/samanthajayasinghe/cl-tech)
 This project integrated with travis-ci.com and build the project for following PHP version 
-* PHP 5.6
-* PHP 7.0
-* PHP 7.1
-* PHP 7.2
+* PHP 5.6 [![Travis Test](https://img.shields.io/travis/samanthajayasinghe/cl-tech/master.svg)](https://travis-ci.org/samanthajayasinghe/cl-tech)
+* PHP 7.0 [![Travis Test](https://img.shields.io/travis/samanthajayasinghe/cl-tech/master.svg)](https://travis-ci.org/samanthajayasinghe/cl-tech)
+* PHP 7.1 [![Travis Test](https://img.shields.io/travis/samanthajayasinghe/cl-tech/master.svg)](https://travis-ci.org/samanthajayasinghe/cl-tech)
+* PHP 7.2 [![Travis Test](https://img.shields.io/travis/samanthajayasinghe/cl-tech/master.svg)](https://travis-ci.org/samanthajayasinghe/cl-tech)
 
