@@ -1,13 +1,13 @@
 # API Explorer
 API Explorer is featured to call the third-party API's via any interfaces.
-
+[[#toc|Contents]]
 ## How it supports to Quick Book API Explorer
 API Explorer implements the Quick Book Adapter which supports to get the following information
 * Quick Book access token
 * Execute HTTP Request for any HTTP method( Get, Post, Put, Delete ) 
 * Get all endpoints 
 
-## API Explorer Architecture[Architecture] 
+## API Explorer Architecture 
 ### Component Diagram
 The component diagram shows how application layer interconnects with each other layers.
 [[/images/API-Explorer Componen.jpg|component diagram]]
