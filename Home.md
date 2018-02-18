@@ -32,13 +32,13 @@ The class diagram describes how classes are arranged in packages.
 
 ## CI/CD Pipeline
 ### Build
-This project is integrated using travis-ci.com and is built for the following PHP versions 
+This project is integrated using travis-ci.com and is built for the following PHP versions. 
 * PHP 5.6 [![Travis Test](https://img.shields.io/travis/samanthajayasinghe/cl-tech/master.svg)](https://travis-ci.org/samanthajayasinghe/cl-tech)
 * PHP 7.0 [![Travis Test](https://img.shields.io/travis/samanthajayasinghe/cl-tech/master.svg)](https://travis-ci.org/samanthajayasinghe/cl-tech)
 * PHP 7.1 [![Travis Test](https://img.shields.io/travis/samanthajayasinghe/cl-tech/master.svg)](https://travis-ci.org/samanthajayasinghe/cl-tech)
 * PHP 7.2 [![Travis Test](https://img.shields.io/travis/samanthajayasinghe/cl-tech/master.svg)](https://travis-ci.org/samanthajayasinghe/cl-tech)
 
 ### Code Coverage 
-Code coverage report integrated with codecov.io and it shows code coverage prcentage
+Code coverage report is integrated with codecov.io and it shows code coverage percentage.
 * Coverage : [![codecov](https://codecov.io/gh/samanthajayasinghe/cl-tech/branch/master/graph/badge.svg)](https://codecov.io/gh/samanthajayasinghe/cl-tech)
 
