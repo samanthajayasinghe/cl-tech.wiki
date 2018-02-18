@@ -1,6 +1,6 @@
 # API Explorer
 API Explorer is featured to call the third-party API's via any interfaces.
-[[#toc|API Explorer Architecture]]
+
 ## How it supports to Quick Book API Explorer
 API Explorer implements the Quick Book Adapter which supports to get the following information
 * Quick Book access token
