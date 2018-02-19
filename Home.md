@@ -16,6 +16,7 @@ The class diagram describes how classes are arranged in packages.
 [[/images/cl-tech.png|class diagram]]
 * The HTTPClient class implements IClient interface. The current implementation is based on Guzzle client but it can be to extended with other client implementations as well( eg : CURL, PSR7) 
 * API Adapter package uses Adapter design pattern. However, the system supports many third-party API adapters as well, provided that, it implements IAdapter interface. Currently, System is implemented for QuickBook API adaptor.
+* QuickBook API Adapter encrypt access token to improve the key security. 
 
 ## API Web application
 [[/images/api-explorere-web-app.jpg|web app]]
